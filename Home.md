@@ -2,6 +2,8 @@
 
 This is some text. Some more text. And, some more!
 
+Link to the [[Second Page]].
+
 ## Look Up
 
 * How to link between wikis?
